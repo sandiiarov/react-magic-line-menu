@@ -8,7 +8,7 @@
   "main": "lib/index.js",
   "jsnext:main": "dist/react-magic-line-menu.es.js",
   "module": "dist/react-magic-line-menu.es.js",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "Alex Sandiiarov."
   },
